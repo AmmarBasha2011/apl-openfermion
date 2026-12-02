@@ -1,0 +1,18 @@
+{
+  "name": "openfermion",
+  "version": "1.0.0",
+  "title": "مكتبة openfermion للغة APL",
+  "description": "الكيمياء الكمومية. كلمات عربية للغة APL تلف حزمة openfermion.",
+  "entry": "openfermion_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openfermion"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openfermion"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openfermion"
+}
