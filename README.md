@@ -24,7 +24,7 @@ pip install openfermion
 
 ## الكلمات اللي بتضيفها
 
-**2463 عنصراً عربياً** (الدوال: 2374، الثوابت: 89).
+**2456 عنصراً عربياً** (الدوال: 2367، الثوابت: 89).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -561,13 +561,6 @@ pip install openfermion
 | `فيرميون_ريساورك_يستيماتيس_ثك_كومبوت_كوست_ثك_تيست_THC_كوست_تيست_تيست_لي_ثك` | `openfermion.resource_estimates.thc.compute_cost_thc_test.THCCostTest.test_li_thc` | دالة |
 | `فيرميون_ريساورك_يستيماتيس_ثك_كومبوت_كوست_ثك_كومبوت_كوست` | `openfermion.resource_estimates.thc.compute_cost_thc.compute_cost` | دالة |
 | `فيرميون_ريساورك_يستيماتيس_ثك_كومبوت_لامبدا_ثك_تيست_تيست_لامبدا` | `openfermion.resource_estimates.thc.compute_lambda_thc_test.test_lambda` | دالة |
-| `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_اداجراد_أسّي_ديكي` | `openfermion.resource_estimates.thc.utils.adagrad.exponential_decay` | دالة |
-| `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_اداجراد_اداجراد` | `openfermion.resource_estimates.thc.utils.adagrad.adagrad` | دالة |
-| `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_اداجراد_بيسيويس_كونستانت` | `openfermion.resource_estimates.thc.utils.adagrad.piecewise_constant` | دالة |
-| `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_اداجراد_كثير_حدود_ديكي` | `openfermion.resource_estimates.thc.utils.adagrad.polynomial_decay` | دالة |
-| `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_اداجراد_كونستانت` | `openfermion.resource_estimates.thc.utils.adagrad.constant` | دالة |
-| `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_اداجراد_ماك_ستشيدول` | `openfermion.resource_estimates.thc.utils.adagrad.make_schedule` | دالة |
-| `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_اداجراد_ينفيرس_وقت_ديكي` | `openfermion.resource_estimates.thc.utils.adagrad.inverse_time_decay` | دالة |
 | `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_ثك_فاكتوريزاتيون_اداجراد_وبت_ثك` | `openfermion.resource_estimates.thc.utils.thc_factorization.adagrad_opt_thc` | دالة |
 | `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_ثك_فاكتوريزاتيون_استدعاء_باك_ستور` | `openfermion.resource_estimates.thc.utils.thc_factorization.CallBackStore` | دالة |
 | `فيرميون_ريساورك_يستيماتيس_ثك_وتيلس_ثك_فاكتوريزاتيون_لبفجسب_وبت_تشوليسكي` | `openfermion.resource_estimates.thc.utils.thc_factorization.lbfgsb_opt_cholesky` | دالة |
